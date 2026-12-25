@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(160deg, #0f1115, #1f2630);
+  color: #e8e8e8;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 2.6rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #f0a500;
+}
+
+header p {
+  color: #a0a7b4;
+  margin-top: 8px;
+}
+
+/* Cards arrange themselves to fit the screen */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #252c37;
+  border: 1px solid #343d4b;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+/* Lift the card when the mouse is over it */
+.card:hover {
+  transform: translateY(-10px);
+  border-color: #f0a500;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
+
+.photo {
+  height: 180px;
+  background: #e9ecef;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* shows the whole gun without cropping */
+  padding: 10px;
+}
+
+.info {
+  padding: 20px;
+}
+
+.tag {
+  display: inline-block;
+  background: #f0a500;
+  color: #111;
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.info h2 {
+  margin: 12px 0 8px;
+}
+
+.info p {
+  color: #b8bfcb;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.info ul {
+  list-style: none;
+  margin-top: 15px;
+}
+
+.info li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+  border-top: 1px solid #3a4352;
+  font-size: 0.9rem;
+}
+
+.info li span {
+  color: #f0a500;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  color: #6f7785;
+  font-size: 0.85rem;
+}
